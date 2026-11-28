@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maharaja Sastha H — Resume</title>
+  <style>
+    :root {
+      --navy: #0F172A;
+      --blue: #2563EB;
+      --text: #1E293B;
+      --muted: #475569;
+      --line: #CBD5E1;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px;
+      font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+      background: #E2E8F0;
+      color: var(--text);
+      line-height: 1.48;
+    }
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 8px;
+      border: 1px solid var(--blue);
+      background: var(--blue);
+      color: #fff;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn.secondary {
+      background: #fff;
+      color: var(--navy);
+      border-color: var(--line);
+    }
+    .sheet {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 32px 38px;
+      border-radius: 12px;
+      box-shadow: 0 12px 35px rgba(15, 23, 42, 0.12);
+    }
+    header {
+      text-align: center;
+      border-bottom: 2px solid var(--navy);
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.75rem;
+      letter-spacing: 0.03em;
+      color: var(--navy);
+    }
+    .contact {
+      margin-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px 14px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .contact a { color: inherit; text-decoration: none; }
+    section { margin-bottom: 14px; }
+    h2 {
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--navy);
+      border-bottom: 1px solid var(--navy);
+      padding-bottom: 3px;
+      margin: 0 0 8px;
+    }
+    p { margin: 0; font-size: 0.92rem; }
+    .skills-table {
+      display: grid;
+      gap: 4px;
+      font-size: 0.9rem;
+    }
+    .skill-row {
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      gap: 10px;
+    }
+    .skill-row strong { color: var(--navy); }
+    .entry { margin-bottom: 8px; }
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-weight: 700;
+      color: var(--navy);
+      font-size: 0.94rem;
+    }
+    .entry-sub { color: var(--muted); font-style: italic; font-size: 0.88rem; }
+    ul { margin: 4px 0 0; padding-left: 18px; }
+    li { margin-bottom: 3px; font-size: 0.9rem; }
+    .proj-list { display: grid; gap: 6px; padding-left: 18px; }
+    .proj-title { font-weight: 700; color: var(--navy); }
+    .proj-meta { display: block; font-style: italic; color: var(--muted); font-size: 0.85rem; }
+    @media (max-width: 600px) {
+      .sheet { padding: 22px 18px; }
+      .skill-row { grid-template-columns: 1fr; gap: 2px; }
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .toolbar { display: none; }
+      .sheet { box-shadow: none; padding: 0; border-radius: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a class="btn secondary" href="index.html">&larr; Back to Portfolio</a>
+    <button class="btn" type="button" onclick="window.print()">Download / Save as PDF</button>
+  </div>
+
+  <article class="sheet">
+    <header>
+      <h1>MAHARAJA SASTHA H</h1>
+      <div class="contact">
+        <a href="tel:+918610533679">+91 8610533679</a>
+        <span>|</span>
+        <a href="mailto:maharajasastha888@gmail.com">maharajasastha888@gmail.com</a>
+        <span>|</span>
+        <a href="https://linkedin.com/in/maharaja-sastha-1468002a" target="_blank" rel="noopener">linkedin.com/in/maharaja-sastha-1468002a</a>
+        <span>|</span>
+        <a href="https://github.com/maharajasastha888-ai" target="_blank" rel="noopener">github.com/maharajasastha888-ai</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Objective</h2>
+      <p>
+        Motivated Computer Science Engineering student with knowledge in Full-Stack Web Development, Java,
+        Python, MySQL and AI automation. Hands-on experience developing web applications and AI-based
+        solutions. Strong interest in software development, problem solving and learning modern technologies.
+      </p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-table">
+        <div class="skill-row"><strong>Languages:</strong><span>Java (Intermediate), Python (Basic), JavaScript</span></div>
+        <div class="skill-row"><strong>Frameworks / Web:</strong><span>HTML, CSS, JavaScript, Java Full Stack (Basics / Learning)</span></div>
+        <div class="skill-row"><strong>Backend:</strong><span>JDBC, Servlets (Basics)</span></div>
+        <div class="skill-row"><strong>Database:</strong><span>MySQL</span></div>
+        <div class="skill-row"><strong>Tools:</strong><span>VS Code, GitHub</span></div>
+        <div class="skill-row"><strong>AI Concepts:</strong><span>Generative AI, Prompt Engineering, AI Automation, OCR, Computer Vision</span></div>
+        <div class="skill-row"><strong>Core Concepts:</strong><span>Problem Solving, Debugging</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Internship</h2>
+      <div class="entry">
+        <div class="entry-head"><span>AI &amp; Automation Intern</span><span>2026</span></div>
+        <div class="entry-sub">Internship Program</div>
+        <ul>
+          <li>Developed an ATS Resume Analyzer using AI to evaluate resumes against job descriptions and provide matching scores.</li>
+          <li>Built an AI-powered Bill Scanner to extract and process invoice details using OCR techniques.</li>
+          <li>Worked on an OCT (Optical Coherence Tomography) Scanner project for medical image analysis using AI and computer vision concepts.</li>
+          <li>Developed OpenCV-based Computer Vision applications for image processing, object detection and automation.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-head"><span>B.E. – Computer Science Engineering</span><span>Batch: 2023 – 2027</span></div>
+        <div class="entry-sub">PSN Engineering College, Tirunelveli</div>
+        <p style="margin-top: 4px;"><strong>Strengths:</strong> Quick Learner | Team Player | Strong Interest in Software Development</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <ul class="proj-list">
+        <li>
+          <span class="proj-title">ATS Resume Analyzer</span>
+          <span class="proj-meta">AI / Resume Analysis</span>
+          Developed an AI-based system to evaluate resumes against job descriptions and provide matching scores.
+        </li>
+        <li>
+          <span class="proj-title">AI-Powered Bill Scanner</span>
+          <span class="proj-meta">OCR / AI Automation</span>
+          Built an AI-based scanner to extract and process invoice details using OCR techniques.
+        </li>
+        <li>
+          <span class="proj-title">OCT Scanner</span>
+          <span class="proj-meta">AI / Computer Vision</span>
+          Worked on medical image analysis using AI and computer vision concepts.
+        </li>
+        <li>
+          <span class="proj-title">OpenCV Computer Vision Applications</span>
+          <span class="proj-meta">OpenCV / Image Processing</span>
+          Developed applications for image processing, object detection and automation.
+        </li>
+        <li>
+          <span class="proj-title">AI-Powered Healthcare Application</span>
+          <span class="proj-meta">AI / Healthcare / Full-Stack Development</span>
+          <ul>
+            <li>Developed an AI-powered healthcare application for managing patient health information and healthcare-related services.</li>
+            <li>Integrated AI and OCR concepts to support medical document and prescription processing.</li>
+            <li>Designed the application with a user-friendly interface for accessing and managing healthcare information.</li>
+          </ul>
+        </li>
+        <li>
+          <span class="proj-title">Hospital Management System</span>
+          <span class="proj-meta">HTML / CSS / JavaScript / MySQL</span>
+          Developed a full-stack web application concept with a web frontend and MySQL database.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Certification</h2>
+      <ul>
+        <li>Infosmite EduTech LLP – Data Analytics</li>
+        <li>AECSION EdTech Solutions – Internship Completion Certificate</li>
+      </ul>
+    </section>
+
+    <section style="margin-bottom: 0;">
+      <h2>Languages</h2>
+      <p>Tamil (Native), English</p>
+    </section>
+  </article>
+</body>
+</html>

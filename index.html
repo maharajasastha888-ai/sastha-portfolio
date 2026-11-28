@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Maharaja Sastha H | Computer Science Engineering &amp; AI Portfolio</title>
+  <meta name="description" content="Personal portfolio of Maharaja Sastha H, a B.E. Computer Science Engineering student building AI automation, computer vision, OCR, and full-stack web applications.">
+  <meta name="keywords" content="Maharaja Sastha H, Portfolio, Computer Science Engineering, AI Developer, Web Developer, Python, Java, SQL, OpenCV, OCR">
+  <meta name="author" content="Maharaja Sastha H">
+  <meta property="og:title" content="Maharaja Sastha H | Portfolio">
+  <meta property="og:description" content="Computer Science Engineering student building AI automation, computer vision, and full-stack web solutions.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0F172A">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Maharaja Sastha H",
+    "jobTitle": "Computer Science Engineering Student & AI/Web Developer",
+    "email": "mailto:maharajasastha888@gmail.com",
+    "telephone": "+91-86105-33679",
+    "sameAs": [
+      "https://github.com/maharajasastha888-ai",
+      "https://linkedin.com/in/maharaja-sastha-1468002a"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Smooth Page Preloader -->
+  <div id="preloader" class="preloader" role="status" aria-label="Loading portfolio">
+    <div class="preloader-core">
+      <div class="preloader-ring">
+        <span class="preloader-logo">HS<span>.</span></span>
+      </div>
+      <span class="preloader-label">Initializing Portfolio</span>
+    </div>
+  </div>
+
+  <!-- Particle & Starfield Background -->
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--one"></div>
+    <div class="ambient-orb ambient-orb--two"></div>
+  </div>
+
+  <!-- Sticky Glass Navbar -->
+  <header id="navbar" class="navbar">
+    <div class="container navbar-inner">
+      <a href="#home" class="logo" aria-label="Maharaja Sastha H Home">HS<span class="logo-dot">.</span></a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link is-active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#internships" class="nav-link">Internships</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+
+        <button id="hamburger" class="hamburger" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Animated Navigation Drawer -->
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation" aria-hidden="true">
+    <ul class="mobile-drawer-list">
+      <li><a href="#home" class="mobile-drawer-link">Home <span>01</span></a></li>
+      <li><a href="#about" class="mobile-drawer-link">About Me <span>02</span></a></li>
+      <li><a href="#skills" class="mobile-drawer-link">Skills <span>03</span></a></li>
+      <li><a href="#projects" class="mobile-drawer-link">Projects <span>04</span></a></li>
+      <li><a href="#education" class="mobile-drawer-link">Education <span>05</span></a></li>
+      <li><a href="#internships" class="mobile-drawer-link">Internships <span>06</span></a></li>
+      <li><a href="#contact" class="mobile-drawer-link">Contact Me <span>07</span></a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- 1. HOME / HERO SECTION -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-status hero-stagger">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Open to Internships &amp; Entry-Level Roles
+          </div>
+
+          <p class="hero-greeting hero-stagger">Hello, I’m</p>
+          <h1 class="hero-name hero-stagger">Maharaja Sastha H</h1>
+
+          <div class="hero-degree hero-stagger">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+            <span>Computer Science Engineering</span>
+          </div>
+
+          <div class="hero-typing-row hero-stagger" aria-live="polite">
+            <span id="typing-text">AI &amp; Web Developer</span>
+            <span class="typing-cursor" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-bio hero-stagger">
+            Building intelligent web applications and AI-powered automation tools that turn documents,
+            medical scans, and real-world data into actionable insights.
+          </p>
+
+          <div class="hero-cta hero-stagger">
+            <a href="#projects" class="btn btn--primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+              </svg>
+              View My Projects
+            </a>
+
+            <a id="download-resume-btn" href="resume.html" target="_blank" rel="noopener noreferrer" class="btn btn--glass">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Download Resume
+            </a>
+          </div>
+
+          <div class="hero-socials hero-stagger" aria-label="Social and contact links">
+            <a href="https://linkedin.com/in/maharaja-sastha-1468002a" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn profile" title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+              </svg>
+            </a>
+
+            <a href="https://github.com/maharajasastha888-ai" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub profile" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33s1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path>
+              </svg>
+            </a>
+
+            <a href="mailto:maharajasastha888@gmail.com" class="social-icon" aria-label="Send email to Maharaja Sastha H" title="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+
+            <a href="tel:+918610533679" class="social-icon" aria-label="Call +91 86105 33679" title="Phone">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-metrics hero-stagger">
+            <div class="metric-box">
+              <span class="metric-value">6</span>
+              <span class="metric-label">Projects Built</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-value">2026</span>
+              <span class="metric-label">AI Internship</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-value">2027</span>
+              <span class="metric-label">B.E. Class</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Circular Profile Photo + Rotating Glowing Rings + Floating Tech Icons -->
+        <div class="hero-visual hero-stagger">
+          <div class="avatar-stage">
+            <div class="avatar-glow" aria-hidden="true"></div>
+            <div class="neon-ring neon-ring--dashed" aria-hidden="true"></div>
+            <div class="neon-ring neon-ring--outer" aria-hidden="true"></div>
+            <div class="neon-ring neon-ring--inner" aria-hidden="true"></div>
+
+            <div class="avatar-frame">
+              <img src="assets/profile.jpg" alt="Portrait of Maharaja Sastha H" width="370" height="370">
+            </div>
+
+            <!-- Floating Tech Icons: Python, Java, SQL, HTML, CSS, JavaScript -->
+            <div class="float-tech float-tech--python" title="Python">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2c-3.3 0-3 1.4-3 1.4V5h6v.6H7.5S4 5.2 4 9.5s3 4.2 3 4.2h1.7v-2.1s-.1-2.6 2.6-2.6h4.4s2.5.1 2.5-2.4V4.5S18.6 2 12 2zm-1.6 1.5a.8.8 0 1 1 0 1.6.8.8 0 0 1 0-1.6z" fill="#3B82F6"/>
+                <path d="M12 22c3.3 0 3-1.4 3-1.4V19H9v-.6h7.5s3.5.4 3.5-3.9-3-4.2-3-4.2h-1.7v2.1s.1 2.6-2.6 2.6H8.3s-2.5-.1-2.5 2.4v2.1S5.4 22 12 22zm1.6-1.5a.8.8 0 1 1 0-1.6.8.8 0 0 1 0 1.6z" fill="#00BFFF"/>
+              </svg>
+              <span>Python</span>
+            </div>
+
+            <div class="float-tech float-tech--java" title="Java">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#00BFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+                <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+                <line x1="6" y1="2" x2="6" y2="5"/>
+                <line x1="10" y1="2" x2="10" y2="5"/>
+                <line x1="14" y1="2" x2="14" y2="5"/>
+              </svg>
+              <span>Java</span>
+            </div>
+
+            <div class="float-tech float-tech--sql" title="SQL">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <ellipse cx="12" cy="5" rx="8" ry="3"/>
+                <path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/>
+                <path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/>
+              </svg>
+              <span>SQL</span>
+            </div>
+
+            <div class="float-tech float-tech--html" title="HTML5">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#00BFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6"/>
+                <polyline points="8 6 2 12 8 18"/>
+              </svg>
+              <span>HTML</span>
+            </div>
+
+            <div class="float-tech float-tech--css" title="CSS3">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                <polyline points="2 12 12 17 22 12"/>
+                <polyline points="2 17 12 22 22 17"/>
+              </svg>
+              <span>CSS</span>
+            </div>
+
+            <div class="float-tech float-tech--js" title="JavaScript">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="4" fill="#3B82F6" fill-opacity="0.22" stroke="#00BFFF" stroke-width="1.8"/>
+                <text x="12" y="16" text-anchor="middle" fill="#00BFFF" font-family="Space Grotesk, sans-serif" font-size="9.5" font-weight="700">JS</text>
+              </svg>
+              <span>JS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="section section--alt">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <span class="section-kicker">About Me</span>
+          <h2 class="section-title">A CS student focused on learning &amp; building.</h2>
+          <p class="section-subtitle">Blending full-stack engineering fundamentals with practical AI automation and computer vision.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-story reveal-up">
+            <p>
+              Motivated Computer Science Engineering student with knowledge in Full-Stack Web Development,
+              Java, Python, MySQL and AI automation. Hands-on experience developing web applications
+              and AI-based solutions.
+            </p>
+            <p>
+              Strong interest in software development, problem solving and learning modern technologies,
+              applying OCR and computer vision to turn documents and medical images into useful data.
+            </p>
+            <div class="about-highlights">
+              <span class="highlight-pill">Quick Learner</span>
+              <span class="highlight-pill">Team Player</span>
+              <span class="highlight-pill">Problem Solving</span>
+              <span class="highlight-pill">Debugging</span>
+            </div>
+          </div>
+
+          <div class="facts-grid">
+            <div class="glass-card fact-card reveal-up">
+              <span class="fact-label">Degree</span>
+              <strong class="fact-value">B.E. – Computer Science Engineering</strong>
+            </div>
+            <div class="glass-card fact-card reveal-up">
+              <span class="fact-label">College</span>
+              <strong class="fact-value">PSN Engineering College, Tirunelveli</strong>
+            </div>
+            <div class="glass-card fact-card reveal-up">
+              <span class="fact-label">Strengths</span>
+              <strong class="fact-value">Quick Learner, Team Player, Software Development</strong>
+            </div>
+            <div class="glass-card fact-card reveal-up">
+              <span class="fact-label">Languages</span>
+              <strong class="fact-value">Tamil (Native), English</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SKILLS SECTION -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <span class="section-kicker">Skills</span>
+          <h2 class="section-title">Core technical toolkit.</h2>
+          <p class="section-subtitle">
+            Built through academic coursework, hands-on projects, and internship engineering.
+            Progress percentages can be customized directly in <code>js/config.js</code>.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Python -->
+          <article class="glass-card skill-card reveal-up" data-skill="python">
+            <div class="skill-head">
+              <div class="skill-identity">
+                <div class="skill-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2c-3.3 0-3 1.4-3 1.4V5h6v.6H7.5S4 5.2 4 9.5s3 4.2 3 4.2h1.7v-2.1s-.1-2.6 2.6-2.6h4.4s2.5.1 2.5-2.4V4.5S18.6 2 12 2zm-1.6 1.5a.8.8 0 1 1 0 1.6.8.8 0 0 1 0-1.6z" fill="#3B82F6"/>
+                    <path d="M12 22c3.3 0 3-1.4 3-1.4V19H9v-.6h7.5s3.5.4 3.5-3.9-3-4.2-3-4.2h-1.7v2.1s.1 2.6-2.6 2.6H8.3s-2.5-.1-2.5 2.4v2.1S5.4 22 12 22zm1.6-1.5a.8.8 0 1 1 0-1.6.8.8 0 0 1 0 1.6z" fill="#00BFFF"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="skill-name">Python</h3>
+                  <span class="skill-stage">Core · Basic</span>
+                </div>
+              </div>
+              <span class="skill-badge">Basic</span>
+            </div>
+            <div class="skill-track" role="progressbar" aria-label="Python skill indicator">
+              <div class="skill-fill skill-fill--configurable"></div>
+            </div>
+            <div class="skill-foot">
+              <span class="skill-foot-left">AI, OpenCV &amp; Automation</span>
+              <span class="skill-foot-right">Verified skill</span>
+            </div>
+          </article>
+
+          <!-- Java -->
+          <article class="glass-card skill-card reveal-up" data-skill="java">
+            <div class="skill-head">
+              <div class="skill-identity">
+                <div class="skill-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#00BFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+                    <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+                    <line x1="6" y1="2" x2="6" y2="5"/>
+                    <line x1="10" y1="2" x2="10" y2="5"/>
+                    <line x1="14" y1="2" x2="14" y2="5"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="skill-name">Java</h3>
+                  <span class="skill-stage">Core · Intermediate</span>
+                </div>
+              </div>
+              <span class="skill-badge">Intermediate</span>
+            </div>
+            <div class="skill-track" role="progressbar" aria-label="Java skill indicator">
+              <div class="skill-fill skill-fill--configurable"></div>
+            </div>
+            <div class="skill-foot">
+              <span class="skill-foot-left">OOP, JDBC &amp; Servlets</span>
+              <span class="skill-foot-right">Verified skill</span>
+            </div>
+          </article>
+
+          <!-- SQL -->
+          <article class="glass-card skill-card reveal-up" data-skill="sql">
+            <div class="skill-head">
+              <div class="skill-identity">
+                <div class="skill-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <ellipse cx="12" cy="5" rx="8" ry="3"/>
+                    <path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/>
+                    <path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="skill-name">SQL</h3>
+                  <span class="skill-stage">MySQL · Database</span>
+                </div>
+              </div>
+              <span class="skill-badge">MySQL</span>
+            </div>
+            <div class="skill-track" role="progressbar" aria-label="SQL skill indicator">
+              <div class="skill-fill skill-fill--configurable"></div>
+            </div>
+            <div class="skill-foot">
+              <span class="skill-foot-left">Relational Schema &amp; Queries</span>
+              <span class="skill-foot-right">Verified skill</span>
+            </div>
+          </article>
+
+          <!-- HTML -->
+          <article class="glass-card skill-card reveal-up" data-skill="html">
+            <div class="skill-head">
+              <div class="skill-identity">
+                <div class="skill-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#00BFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6"/>
+                    <polyline points="8 6 2 12 8 18"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="skill-name">HTML</h3>
+                  <span class="skill-stage">Semantic HTML5</span>
+                </div>
+              </div>
+              <span class="skill-badge">HTML5</span>
+            </div>
+            <div class="skill-track" role="progressbar" aria-label="HTML skill indicator">
+              <div class="skill-fill skill-fill--configurable"></div>
+            </div>
+            <div class="skill-foot">
+              <span class="skill-foot-left">Accessible Web Structure</span>
+              <span class="skill-foot-right">Verified skill</span>
+            </div>
+          </article>
+
+          <!-- CSS -->
+          <article class="glass-card skill-card reveal-up" data-skill="css">
+            <div class="skill-head">
+              <div class="skill-identity">
+                <div class="skill-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                    <polyline points="2 12 12 17 22 12"/>
+                    <polyline points="2 17 12 22 22 17"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="skill-name">CSS</h3>
+                  <span class="skill-stage">Modern CSS3</span>
+                </div>
+              </div>
+              <span class="skill-badge">CSS3</span>
+            </div>
+            <div class="skill-track" role="progressbar" aria-label="CSS skill indicator">
+              <div class="skill-fill skill-fill--configurable"></div>
+            </div>
+            <div class="skill-foot">
+              <span class="skill-foot-left">Responsive Layouts &amp; Motion</span>
+              <span class="skill-foot-right">Verified skill</span>
+            </div>
+          </article>
+
+          <!-- JavaScript -->
+          <article class="glass-card skill-card reveal-up" data-skill="javascript">
+            <div class="skill-head">
+              <div class="skill-identity">
+                <div class="skill-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <rect x="3" y="3" width="18" height="18" rx="4" fill="#3B82F6" fill-opacity="0.2" stroke="#00BFFF" stroke-width="1.8"/>
+                    <text x="12" y="16" text-anchor="middle" fill="#00BFFF" font-family="Space Grotesk, sans-serif" font-size="9.5" font-weight="700">JS</text>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="skill-name">JavaScript</h3>
+                  <span class="skill-stage">Interactive Web</span>
+                </div>
+              </div>
+              <span class="skill-badge">ES6+</span>
+            </div>
+            <div class="skill-track" role="progressbar" aria-label="JavaScript skill indicator">
+              <div class="skill-fill skill-fill--configurable"></div>
+            </div>
+            <div class="skill-foot">
+              <span class="skill-foot-left">DOM, Events &amp; Dynamic UI</span>
+              <span class="skill-foot-right">Verified skill</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Additional Technologies & Certifications -->
+        <div class="glass-card toolkit-extra reveal-up">
+          <div class="toolkit-row">
+            <span class="toolkit-title">AI Concepts, Backend &amp; Core Concepts</span>
+            <div class="chip-list">
+              <span class="chip">Generative AI</span>
+              <span class="chip">Prompt Engineering</span>
+              <span class="chip">AI Automation</span>
+              <span class="chip">OCR</span>
+              <span class="chip">OpenCV</span>
+              <span class="chip">Computer Vision</span>
+              <span class="chip">JDBC</span>
+              <span class="chip">Servlets (Basics)</span>
+              <span class="chip">Java Full Stack (Basics / Learning)</span>
+              <span class="chip">Problem Solving</span>
+              <span class="chip">Debugging</span>
+              <span class="chip">VS Code</span>
+              <span class="chip">GitHub</span>
+            </div>
+          </div>
+          <div class="toolkit-row">
+            <span class="toolkit-title">Certifications</span>
+            <div class="chip-list">
+              <span class="chip">Infosmite EduTech LLP – Data Analytics</span>
+              <span class="chip">AECSION EdTech Solutions – Internship Completion Certificate</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS SECTION -->
+    <section id="projects" class="section section--alt">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <span class="section-kicker">Projects</span>
+          <h2 class="section-title">Featured builds &amp; real-world solutions.</h2>
+          <p class="section-subtitle">Explore my AI automation, computer vision, and full-stack web applications.</p>
+        </div>
+
+        <div class="project-filters reveal-up" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All (6)</button>
+          <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">AI &amp; OCR</button>
+          <button type="button" class="filter-btn" data-filter="cv" aria-pressed="false">Computer Vision</button>
+          <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Full Stack Web</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="glass-card project-card reveal-up"
+                   data-project-id="ats-analyzer"
+                   data-category="ai"
+                   data-highlights="Parses candidate resume content and compares keywords against target job descriptions|Calculates an objective match score to highlight strengths and missing skills|Designed to streamline resume screening workflows">
+            <div class="project-media">
+              <img src="assets/projects/ats-analyzer.svg" alt="ATS Resume Analyzer preview graphic" loading="lazy">
+              <span class="project-tag">AI · Resume Analysis</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">ATS Resume Analyzer</h3>
+              <p class="project-desc">Evaluates resumes against job descriptions and generates an actionable compatibility score.</p>
+              <div class="project-tech">
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">AI</span>
+                <span class="tech-pill">NLP</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/maharajasastha888-ai" target="_blank" rel="noopener noreferrer" class="btn btn--glass btn--sm" data-role="github">GitHub</a>
+                <a href="#" class="btn btn--primary btn--sm" data-role="demo">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="glass-card project-card reveal-up"
+                   data-project-id="bill-scanner"
+                   data-category="ai"
+                   data-highlights="Captures invoice images and extracts line items, totals, and metadata via OCR|Automates manual billing entry with AI-assisted text parsing|Built during my 2026 AI & Automation internship">
+            <div class="project-media">
+              <img src="assets/projects/bill-scanner.svg" alt="AI-Powered Bill Scanner preview graphic" loading="lazy">
+              <span class="project-tag">OCR · AI Automation</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">AI-Powered Bill Scanner</h3>
+              <p class="project-desc">Extracts, structures, and processes invoice details automatically using Optical Character Recognition.</p>
+              <div class="project-tech">
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">OCR</span>
+                <span class="tech-pill">AI Automation</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/maharajasastha888-ai" target="_blank" rel="noopener noreferrer" class="btn btn--glass btn--sm" data-role="github">GitHub</a>
+                <a href="#" class="btn btn--primary btn--sm" data-role="demo">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="glass-card project-card reveal-up"
+                   data-project-id="oct-scanner"
+                   data-category="ai cv"
+                   data-highlights="Processes Optical Coherence Tomography medical scans with computer vision pipelines|Assists in analyzing retinal layer structures from diagnostic imagery|Applies AI-driven image enhancement and feature extraction">
+            <div class="project-media">
+              <img src="assets/projects/oct-scanner.svg" alt="OCT Scanner medical imaging preview graphic" loading="lazy">
+              <span class="project-tag">AI · Medical Imaging</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">OCT Scanner</h3>
+              <p class="project-desc">Medical image analysis for Optical Coherence Tomography (OCT) scans powered by AI and computer vision.</p>
+              <div class="project-tech">
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">Computer Vision</span>
+                <span class="tech-pill">AI</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/maharajasastha888-ai" target="_blank" rel="noopener noreferrer" class="btn btn--glass btn--sm" data-role="github">GitHub</a>
+                <a href="#" class="btn btn--primary btn--sm" data-role="demo">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="glass-card project-card reveal-up"
+                   data-project-id="opencv-apps"
+                   data-category="ai cv"
+                   data-highlights="Real-time image filtering, thresholding, and contour analysis using OpenCV|Object detection workflows tailored for visual automation tasks|Modular Python scripts built for fast visual experimentation">
+            <div class="project-media">
+              <img src="assets/projects/opencv-suite.svg" alt="OpenCV Computer Vision Applications preview graphic" loading="lazy">
+              <span class="project-tag">OpenCV · Vision</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">OpenCV Computer Vision Applications</h3>
+              <p class="project-desc">Developed OpenCV-based applications for image processing, object detection, and automation.</p>
+              <div class="project-tech">
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">OpenCV</span>
+                <span class="tech-pill">Automation</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/maharajasastha888-ai" target="_blank" rel="noopener noreferrer" class="btn btn--glass btn--sm" data-role="github">GitHub</a>
+                <a href="#" class="btn btn--primary btn--sm" data-role="demo">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="glass-card project-card reveal-up"
+                   data-project-id="ai-healthcare"
+                   data-category="ai web"
+                   data-highlights="Developed an AI-powered healthcare application for managing patient health information and healthcare-related services|Integrated AI and OCR concepts to support medical document and prescription processing|Designed the application with a user-friendly interface for accessing and managing healthcare information">
+            <div class="project-media">
+              <img src="assets/projects/ai-healthcare.svg" alt="AI-Powered Healthcare Application preview graphic" loading="lazy">
+              <span class="project-tag">AI · Healthcare · Full-Stack</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">AI-Powered Healthcare Application</h3>
+              <p class="project-desc">Manages patient health information and healthcare services using AI and OCR for medical document and prescription processing.</p>
+              <div class="project-tech">
+                <span class="tech-pill">AI</span>
+                <span class="tech-pill">OCR</span>
+                <span class="tech-pill">HTML / CSS / JS</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/maharajasastha888-ai" target="_blank" rel="noopener noreferrer" class="btn btn--glass btn--sm" data-role="github">GitHub</a>
+                <a href="#" class="btn btn--primary btn--sm" data-role="demo">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="glass-card project-card reveal-up"
+                   data-project-id="hospital-ms"
+                   data-category="web"
+                   data-highlights="Structured full-stack hospital workflow design covering patient and record management|Responsive HTML, CSS, and JavaScript user interface|Backed by relational MySQL tables for persistent storage">
+            <div class="project-media">
+              <img src="assets/projects/hospital-ms.svg" alt="Hospital Management System preview graphic" loading="lazy">
+              <span class="project-tag">Full Stack · MySQL</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Hospital Management System</h3>
+              <p class="project-desc">A full-stack web application concept pairing an interactive web frontend with a structured MySQL database.</p>
+              <div class="project-tech">
+                <span class="tech-pill">HTML</span>
+                <span class="tech-pill">CSS</span>
+                <span class="tech-pill">JavaScript</span>
+                <span class="tech-pill">MySQL</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/maharajasastha888-ai" target="_blank" rel="noopener noreferrer" class="btn btn--glass btn--sm" data-role="github">GitHub</a>
+                <a href="#" class="btn btn--primary btn--sm" data-role="demo">Live Demo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EDUCATION SECTION -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <span class="section-kicker">Education</span>
+          <h2 class="section-title">Academic background.</h2>
+          <p class="section-subtitle">Strong foundations in computer science engineering and core analytical subjects.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="glass-card timeline-item reveal-up">
+            <span class="timeline-date">Batch: 2023 – 2027</span>
+            <h3 class="timeline-title">B.E. – Computer Science Engineering</h3>
+            <p class="timeline-org">PSN Engineering College, Tirunelveli</p>
+            <span class="timeline-badge">Strengths: Quick Learner | Team Player | Strong Interest in Software Development</span>
+          </article>
+
+          <article class="glass-card timeline-item reveal-up">
+            <span class="timeline-date">Higher Secondary</span>
+            <h3 class="timeline-title">Higher Secondary Certificate (HSC)</h3>
+            <p class="timeline-org">Schaffter Higher Secondary School</p>
+            <span class="timeline-badge">Score: 80%</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. INTERNSHIPS SECTION -->
+    <section id="internships" class="section section--alt">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <span class="section-kicker">Internships</span>
+          <h2 class="section-title">Practical AI &amp; automation experience.</h2>
+          <p class="section-subtitle">Hands-on engineering applying OCR, OpenCV, and AI automation to real workflows.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="glass-card timeline-item reveal-up">
+            <span class="timeline-date">2026</span>
+            <h3 class="timeline-title">AI &amp; Automation Intern</h3>
+            <p class="timeline-org">Internship Program · AECSION EdTech Solutions (Completion Certified)</p>
+            <ul class="timeline-points">
+              <li>Developed an ATS Resume Analyzer using AI to evaluate resumes against job descriptions and provide matching scores.</li>
+              <li>Built an AI-powered Bill Scanner to extract and process invoice details using OCR techniques.</li>
+              <li>Worked on an OCT (Optical Coherence Tomography) Scanner project for medical image analysis using AI and computer vision concepts.</li>
+              <li>Developed OpenCV-based Computer Vision applications for image processing, object detection, and automation.</li>
+            </ul>
+            <div class="chip-list" style="margin-top: 16px;">
+              <span class="tech-pill">OCR</span>
+              <span class="tech-pill">OpenCV</span>
+              <span class="tech-pill">Computer Vision</span>
+              <span class="tech-pill">AI Automation</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT ME SECTION -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <span class="section-kicker">Contact Me</span>
+          <h2 class="section-title">Let’s connect &amp; build together.</h2>
+          <p class="section-subtitle">Reach out directly via email, phone, LinkedIn, or GitHub — or draft an email right here.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards">
+            <a href="mailto:maharajasastha888@gmail.com" class="glass-card contact-card reveal-up">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </div>
+              <div class="contact-meta">
+                <span>Email</span>
+                <strong>maharajasastha888@gmail.com</strong>
+              </div>
+            </a>
+
+            <a href="tel:+918610533679" class="glass-card contact-card reveal-up">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div class="contact-meta">
+                <span>Phone</span>
+                <strong>+91 86105 33679</strong>
+              </div>
+            </a>
+
+            <a href="https://linkedin.com/in/maharaja-sastha-1468002a" target="_blank" rel="noopener noreferrer" class="glass-card contact-card reveal-up">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+                </svg>
+              </div>
+              <div class="contact-meta">
+                <span>LinkedIn</span>
+                <strong>linkedin.com/in/maharaja-sastha-1468002a</strong>
+              </div>
+            </a>
+
+            <a href="https://github.com/maharajasastha888-ai" target="_blank" rel="noopener noreferrer" class="glass-card contact-card reveal-up">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33s1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path>
+                </svg>
+              </div>
+              <div class="contact-meta">
+                <span>GitHub</span>
+                <strong>github.com/maharajasastha888-ai</strong>
+              </div>
+            </a>
+          </div>
+
+          <form id="contact-form" class="glass-card contact-form reveal-up">
+            <div class="form-field">
+              <label for="contact-name">Your Name</label>
+              <input id="contact-name" type="text" placeholder="Enter your name" required>
+            </div>
+            <div class="form-field">
+              <label for="contact-subject">Subject</label>
+              <input id="contact-subject" type="text" placeholder="Internship / Collaboration / Project Inquiry" required>
+            </div>
+            <div class="form-field">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" rows="4" placeholder="Write your message..." required></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn--primary">Send Email Draft</button>
+              <button id="copy-email-btn" type="button" class="btn btn--glass">Copy Email</button>
+            </div>
+            <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Maharaja Sastha H. All rights reserved.</p>
+      <a href="#home" class="back-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Interactive Project Live Preview Modal -->
+  <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="glass-card modal-panel">
+      <div class="modal-head">
+        <div>
+          <span id="modal-cat" class="section-kicker" style="margin-bottom: 8px;">Project Preview</span>
+          <h3 id="modal-title" class="project-title"></h3>
+        </div>
+        <button id="modal-close" class="modal-close" type="button" aria-label="Close project preview">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <img id="modal-img" class="modal-preview-img" src="" alt="">
+      <p id="modal-desc" class="project-desc"></p>
+      <ul id="modal-highlights" class="modal-list"></ul>
+      <div id="modal-tech" class="project-tech" style="margin-bottom: 18px;"></div>
+      <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+        <a id="modal-github" href="https://github.com/maharajasastha888-ai" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">View on GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- GSAP + ScrollTrigger (with built-in IntersectionObserver fallback in main.js) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
